@@ -49,6 +49,7 @@ C and C++ are both broadly supported in the WebAssembly ecosystem. WASI/Wagi sup
 .NET has experimental support for WASI, so many (if not all) .NET languages, including C# and F#, can be used to write Spin applications.
 
 - The [C# entry in the Wasm Language Guide](https://www.fermyon.com/wasm-languages/c-sharp) has a full example.
+- [NetWasm](https://github.com/zion-sati/NetWasm) compiles C# ahead of time to WASI 0.3 components. Its `netwasm-serverless` template builds an HTTP component that runs with `spin up`; its [HTTP services guide](https://github.com/zion-sati/NetWasm/blob/main/docs/http-services.md#run-and-host-it) has the Spin manifest. The compiler is under the NetWasm Community License, free for individuals, non-commercial open-source work, and small and medium-sized businesses.
 
 ## Grain
 
